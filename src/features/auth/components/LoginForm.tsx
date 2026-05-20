@@ -1,7 +1,9 @@
 import React, { useState } from "react";
 import { Input } from "../../../components/UI/Input";
+import { useNavigate } from "react-router-dom";
 
 export function LoginForm() {
+  const navigate = useNavigate();
   const [credentials, setCredentials] = useState({
     text: "",
     password: "",
@@ -17,14 +19,10 @@ export function LoginForm() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsLoading(true);
-
-    // Simulamos una llamada a una API
-    console.log("Enviando a servidor:", credentials);
-
-    setTimeout(() => {
-      alert("Login intentado con: " + credentials.text);
-      setIsLoading(false);
-    }, 1500);
+    const isAuthenticated = true;
+    if (isAuthenticated) {
+      navigate("/menu");
+    }
   };
 
   return (

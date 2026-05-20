@@ -1,0 +1,43 @@
+aside {
+  width: 260px;
+  height: 100vh;
+  background: #0f172a;
+  color: rgb(167, 223, 14);
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+}
+.closeButton {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0.8rem;
+  color: #f87171;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin-top: auto;
+}
+li > a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0.8rem;
+  color: #94a3b8;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.contenedorlogo {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logoYovi {
+  width: 35px;
+  height: 35px;
+  background: #3b82f6;
+  border-radius: 8px;
+}

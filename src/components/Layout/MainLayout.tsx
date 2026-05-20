@@ -1,6 +1,7 @@
 import React from "react";
 import { Sidebar } from "./Sidebar";
 import { User } from "lucide-react";
+import "../../css/styleMainLayout.css";
 
 interface Props {
   children: React.ReactNode;
@@ -13,16 +14,7 @@ export function MainLayout({ children }: Props) {
 
       <div style={{ flexGrow: 1, display: "flex", flexDirection: "column" }}>
         {/* HEADER */}
-        <header
-          style={{
-            height: "30px",
-            background: "rgb(60, 135, 197)",
-            borderBottom: "1px solid #E2E8F0",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "end",
-          }}
-        >
+        <header>
           <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
             <div
               style={{

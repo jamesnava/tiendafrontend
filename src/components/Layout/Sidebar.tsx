@@ -7,6 +7,7 @@ import {
   Settings,
   LogOut,
 } from "lucide-react";
+import "../../css/styleSide.css";
 
 const menuItems = [
   { icon: LayoutDashboard, label: "Dashboard", path: "/" },
@@ -19,33 +20,9 @@ const menuItems = [
 
 export function Sidebar() {
   return (
-    <aside
-      style={{
-        width: "260px",
-        height: "100vh",
-        background: "#0F172A", // Navy oscuro profesional
-        color: "white",
-        display: "flex",
-        flexDirection: "column",
-        padding: "1.5rem",
-      }}
-    >
-      <div
-        style={{
-          marginBottom: "2rem",
-          display: "flex",
-          alignItems: "center",
-          gap: "10px",
-        }}
-      >
-        <div
-          style={{
-            width: "35px",
-            height: "35px",
-            background: "#3B82F6",
-            borderRadius: "8px",
-          }}
-        ></div>
+    <aside>
+      <div className="contenedorlogo">
+        <div className="logoYovi"></div>
         <h1 style={{ fontSize: "1.2rem", fontWeight: "bold" }}>YoviMedic</h1>
       </div>
 
@@ -55,16 +32,6 @@ export function Sidebar() {
             <li key={item.label} style={{ marginBottom: "0.5rem" }}>
               <a
                 href="#"
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "12px",
-                  padding: "0.8rem",
-                  color: "#94A3B8",
-                  textDecoration: "none",
-                  borderRadius: "8px",
-                  transition: "all 0.2s",
-                }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.background = "#1E293B";
                   e.currentTarget.style.color = "white";
@@ -82,19 +49,7 @@ export function Sidebar() {
         </ul>
       </nav>
 
-      <button
-        style={{
-          display: "flex",
-          alignItems: "center",
-          gap: "12px",
-          padding: "0.8rem",
-          color: "#F87171",
-          background: "transparent",
-          border: "none",
-          cursor: "pointer",
-          marginTop: "auto",
-        }}
-      >
+      <button className="closeButton">
         <LogOut size={20} />
         <span>Cerrar Sesión</span>
       </button>

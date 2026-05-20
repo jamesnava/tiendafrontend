@@ -1,17 +1,15 @@
-import { MainLayout } from "./components/Layout/MainLayout";
+import { Menu } from "./pages/menu";
+import { Login } from "./pages/login";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 function App() {
   return (
-    <MainLayout>
-      <div
-        style={{
-          background: "white",
-          borderRadius: "12px",
-        }}
-      >
-        <h2>Bienvenidos al panel de trabajo</h2>
-      </div>
-    </MainLayout>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Login />} />
+        <Route path="/menu" element={<Menu />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
